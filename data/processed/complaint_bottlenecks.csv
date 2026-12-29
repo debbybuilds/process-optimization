@@ -1,0 +1,16 @@
+complaint_type,agency,total_tickets,open_tickets,valid_closed_tickets,median_resolution_hours,p90_resolution_hours,pct_breached_72h
+Noise - Residential,NYPD,374938,69,374800,0.72,4.58,2.47
+Illegal Parking,NYPD,296452,20,296430,0.77,3.05,0.03
+Noise - Street/Sidewalk,NYPD,189022,80,188929,0.6,2.68,0.02
+HEAT/HOT WATER,HPD,186356,263,186093,50.87,113.03,29.52
+Blocked Driveway,NYPD,148712,1,148707,0.92,3.6,0.04
+Noise - Vehicle,NYPD,87055,10,87044,0.58,2.72,0.01
+Street Condition,DOT,71815,2969,68826,66.63,443.25,47.2
+UNSANITARY CONDITION,HPD,68964,3396,65568,279.9,1074.3,90.03
+Street Light Condition,DOT,57208,2464,41022,0.0,372.68,21.46
+Water System,DEP,55725,1204,54497,4.42,176.97,16.62
+Noise - Commercial,NYPD,51276,2,51269,0.58,2.62,0.03
+Missed Collection (All Materials),DSNY,47757,7,47750,47.35,145.12,30.08
+Abandoned Vehicle,NYPD,46288,0,46288,0.83,3.7,0.08
+Noise,DEP,44217,480,43617,48.02,173.45,39.09
+Derelict Vehicles,DSNY,41623,256,41367,24.0,96.0,11.97
