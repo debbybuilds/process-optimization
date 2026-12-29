@@ -2,7 +2,8 @@
 
 - To: Director of Operations, Agency SLA Leads, Intake/Triage Manager
 - From: Business / Operations Analytics
-- Dataset: bigquery-public-data.new_york_311.311_service_requests (2020-11-01 to 2021-10-31)
+- Dataset:
+- Interactive Dashboard: [Tableau Public — NYC 311 Operations & SLA Process Optimization](https://public.tableau.com/app/profile/deborah.ologundudu2984/viz/NYC311OperationsSLAProcessOptimization/AgencySLABacklog) bigquery-public-data.new_york_311.311_service_requests (2020-11-01 to 2021-10-31)
 
 ## Executive Summary
 Across the 12-month analysis window, resolution speed and backlog vary dramatically by agency. NYPD handles 1,290,364 tickets with 99.26% closed within 72 hours (median 0.72 hours; 0.02% open), whereas HPD handles 467,214 tickets with only 36.72% closed within 72 hours (median 111.30 hours; P90 699.95 hours). High-volume complaint bottlenecks are led by HPD UNSANITARY CONDITION (68,964 tickets; 90.03% breached 72 hours; median 279.90 hours), DOT Street Condition (71,815 tickets; 47.20% breached), and DEP Noise (44,217 tickets; 39.09% breached).

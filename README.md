@@ -2,6 +2,7 @@
 
 End-to-end operations and process optimization case study analyzing service request cycle times, 72-hour SLA breaches, and open-ticket backlogs using Google BigQuery SQL and Python on 27M+ real municipal records.
 
+- Live Dashboard (Tableau Public): [NYC 311 Operations & SLA Process Optimization](https://public.tableau.com/app/profile/deborah.ologundudu2984/viz/NYC311OperationsSLAProcessOptimization/AgencySLABacklog)
 - Decision Memo: [docs/decision_memo.md](docs/decision_memo.md)
 - Data Dictionary: [data/README.md](data/README.md)
 
